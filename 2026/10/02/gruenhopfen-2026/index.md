@@ -4,6 +4,8 @@ date: "2026-10-02T22:24:00"
 categories: [gebraut]
 ---
 
+![Hopfenhai](gruenhopfen.jpg)
+
 Anfang 2017 habe ich mein erstes eigenes Bier gebraut. Und schon im September desselben Jahres wagte ich mich, am Wegesrand gepflückten wilden Hopfen in den Whirlpool zu werfen. Das fertige Bier schmeckte vor allem grasig (Wildhopfen hat meist nur sehr geringe Aromasäuren), doch die Idee des Frischhopfenbiers ließ mich nicht los und so kaufte ich im Frühjahr 2018 eine Jungpflanze der Sorte _Callista_ und im anschließenden Jahr einen Setzling der Sorte _Cascade_ und pflanzte sie auf meiner Terrasse an.
 
 Damit wusste ich bei der 2019er Ausgabe des _Grünhopfen_ getauften Bieres aufgrund der eigenen Ernte - zumindest ungefähr - was ich zu erwarten hatte. Leider war das Ergebnis trotzdem enttäuschend, und das wiederholte sich zu meinem Leidwesen 2021. 
@@ -12,7 +14,7 @@ Dazu kamen Probleme mit meinem Hopfenanbau: Eine der beiden Pflanzen ging ein (u
 
 Den letzten ernstzunehmenden Ertrag konnte ich 2024 erzielen. Ich habe den frischen Hopfen dann einem Cold IPA beigegeben - doch gegen eine starke Gabe _Nectaron_ Pellets kam die eigene Ernte nicht an. Dieses Jahr gehe ich deshalb back to the roots und verwende außer ein paar Gramm _Magnum_ für die Bittere ausschließlich die eigenen Hopfendolden.
 
-Diese waren dieses Jahr etwas kleiner als gewohnt ([dank der Hitze](https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/schaetzung-hopfen-ernte-tettnang-hitze-trockenheit-100.html)), doch ich konnte dasselbe Volumen ernten, d.h. es gab mehr Früchte und damit hoffentlich auch mehr Lupulin und mehr Geschmack im Bier. Zusätzlich habe ich Ausschlagmenge auf 5l reduziert mit einer etwas malzbetonten Pale-Ale-Mischung, um den Einfluss des Hopfens auf den Geschmack zu erhöhen.
+Diese waren dieses Jahr etwas kleiner als gewohnt ([dank der Hitze](https://www.swr.de/swraktuell/baden-wuerttemberg/friedrichshafen/schaetzung-hopfen-ernte-tettnang-hitze-trockenheit-100.html)), doch ich konnte dasselbe Volumen ernten, d.h. es gab mehr Früchte und damit hoffentlich auch mehr Lupulin und mehr Geschmack im Bier. Zusätzlich habe ich die Ausschlagmenge der etwas malzbetonten Pale-Ale-Mischung auf 5l reduziert, um den Einfluss des Hopfens auf den Geschmack zu erhöhen.
 
 ### Maische
 
