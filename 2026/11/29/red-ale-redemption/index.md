@@ -1,9 +1,10 @@
 ---
-title: "West Coast Red Ale"
+title: "Red Ale Redemption"
 date: "2026-11-29T22:24:00"
 categories: [gebraut]
-draft: true
 ---
+
+### Chaos
 
 Nach fast zehn Jahren als Hobbybrauer hat sich an den Brautagen eine gewisse Routine eingestellt. Diese wird nur durchbrochen, wenn etwas nicht so läuft wie geplant. Und heute war so ein Tag, der ganz anders lief als gedacht.
 
@@ -15,6 +16,9 @@ Die KI schlug vor, mit dem Nudelholz über das Malz zu rollen. Das schien aber n
 
 Und als wäre der zusätzliche Zeitaufwand noch nicht Strafe genug, führte mein amateurhaftes Schroten auch zu einer geringeren Stammwürze als vorher berechnet. Um dies auszugleichen, habe ich das Kochen verlängert (mehr Verdampfung -> weniger Wasser -> höherer Feststoffanteil), was wiederum die Ausschlagmenge verringerte, wodurch ich die Hopfengaben anpassen musste.
 
+### Erlösung
+
+Doch was wollte ich eigentlich erreichen? Die Idee war, mit einem _West Coast Red Ale_ die besten Eigenschaften einiger anderer Biere zu vereinen: Den fruchtigen Hopfengeschmack eines _West Coast IPA_, den Piniengeschmack und malzigen Körper eines _Amber Ale_ und die Rosinensüße eines klassischen _Irish Red Ale_. In diesem Umfeld habe ich schon viel experimentiert und bin auch schon oft gescheitert. Diesmal setze ich zum ersten Mal _Biscuit Malz_ und bin gespannt, ob ich trotz der geringen Stammwürze Alkohol, Bittere und den keksigen Körper gut ausbalanciert bekommen habe.
 
 ### Maische
 
