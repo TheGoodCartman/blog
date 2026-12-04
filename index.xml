@@ -10,7 +10,112 @@
 <atom:link href="https://kingoli.net/blog/index.xml" rel="self" type="application/rss+xml"/>
 <description></description>
 <generator>quarto-1.12.3</generator>
-<lastBuildDate>Sat, 31 Oct 2026 23:44:59 GMT</lastBuildDate>
+<lastBuildDate>Sun, 29 Nov 2026 22:24:00 GMT</lastBuildDate>
+<item>
+  <title>Red Ale Redemption</title>
+  <link>https://kingoli.net/blog/2026/11/29/red-ale-redemption/</link>
+  <description><![CDATA[ 
+
+
+
+
+<section id="chaos" class="level3">
+<h3 class="anchored" data-anchor-id="chaos">Chaos</h3>
+<p>Nach fast zehn Jahren als Hobbybrauer hat sich an den Brautagen eine gewisse Routine eingestellt. Diese wird nur durchbrochen, wenn etwas nicht so läuft wie geplant. Und heute war so ein Tag, der ganz anders lief als gedacht.</p>
+<p>Ich habe nämlich beim Bestellen des Malzes vergessen, das Häkchen bei “Schroten” zu setzen. Dazu muss man wissen, dass ich von Anfang an darauf verzichtet habe, das Malz selber zu schroten. Zum einen braucht man dafür ein eigene Malzmühle, die auch noch Dreck macht, zum anderen ist der Aufpreis für das Schroten bei meinem Dealer quasi null.</p>
+<p>Meinen Bestellfehler merkte ich aber erst, als ich die Malzlieferung einmaischen wollte. Ein kurzer Check mit der KI bestätigte, was ich befürchtet hatte: Ohne Schroten muss ich gar nicht weitermachen, weil das Wasser einfach nicht an die Stärke im Inneren der Malzkörner herankommt. Doch wie breche ich das Malz ohne Mühle auf?</p>
+<p>Die KI schlug vor, mit dem Nudelholz über das Malz zu rollen. Das schien aber nicht zu funktionieren. Also ging ich über zu unserem Küchenmixer: Mit genügend kleinen Portionen und kurzen Iterationen der Pulse-Funktion sah das Ergebnis besser aus. Aber es dauerte fast eine Stunde, bis die 2,6kg geschrotet waren - ein weiteres Argument, dies auch weiterhin den Händler machen zu lassen.</p>
+<p>Und als wäre der zusätzliche Zeitaufwand noch nicht Strafe genug, führte mein amateurhaftes Schroten auch zu einer geringeren Stammwürze als vorher berechnet. Um dies auszugleichen, habe ich das Kochen verlängert (mehr Verdampfung -&gt; weniger Wasser -&gt; höherer Feststoffanteil), was wiederum die Ausschlagmenge verringerte, wodurch ich die Hopfengaben anpassen musste.</p>
+</section>
+<section id="erlösung" class="level3">
+<h3 class="anchored" data-anchor-id="erlösung">Erlösung</h3>
+<p>Doch was wollte ich eigentlich erreichen? Die Idee war, mit einem <em>West Coast Red Ale</em> die besten Eigenschaften einiger anderer Biere zu vereinen: Den fruchtigen Hopfengeschmack eines <em>West Coast IPA</em>, den Piniengeschmack und malzigen Körper eines <em>Amber Ale</em> und die Rosinensüße eines klassischen <em>Irish Red Ale</em>. In diesem Umfeld habe ich schon viel experimentiert und bin auch schon oft gescheitert. Diesmal setze ich zum ersten Mal <em>Biscuit Malz</em> und bin gespannt, ob ich trotz der geringen Stammwürze Alkohol, Bittere und den keksigen Körper gut ausbalanciert bekommen habe.</p>
+</section>
+<section id="maische" class="level3">
+<h3 class="anchored" data-anchor-id="maische">Maische</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Malz</th>
+<th>Menge</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Pale Ale Maris Otter Malz</td>
+<td>2288g</td>
+</tr>
+<tr class="even">
+<td>Caramünch</td>
+<td>117g</td>
+</tr>
+<tr class="odd">
+<td>Biscuit Malz</td>
+<td>117g</td>
+</tr>
+<tr class="even">
+<td>Chocolate Malz</td>
+<td>64g</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="maischverlauf" class="level3">
+<h3 class="anchored" data-anchor-id="maischverlauf">Maischverlauf</h3>
+<ul>
+<li>Einmaischen bei 70°C</li>
+<li>60 Minuten Rast bei 66°C</li>
+<li>Abmaischen bei 78°C</li>
+</ul>
+</section>
+<section id="kochen" class="level3">
+<h3 class="anchored" data-anchor-id="kochen">Kochen</h3>
+<table class="caption-top table">
+<thead>
+<tr class="header">
+<th>Zutat</th>
+<th>Menge</th>
+<th>Kochzeit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Mosaic</td>
+<td>7g</td>
+<td>120min</td>
+</tr>
+<tr class="even">
+<td>Mosaic</td>
+<td>7g</td>
+<td>1min</td>
+</tr>
+<tr class="odd">
+<td>Krush (Cryo Pellets)</td>
+<td>20g</td>
+<td>Whirlpool</td>
+</tr>
+<tr class="even">
+<td>Nectaron (Hopburst)</td>
+<td>3ml</td>
+<td>Stopfen</td>
+</tr>
+</tbody>
+</table>
+</section>
+<section id="gärung" class="level3">
+<h3 class="anchored" data-anchor-id="gärung">Gärung</h3>
+<ul>
+<li>Wyeast 1318 London Ale III Flüssighefe</li>
+</ul>
+
+
+</section>
+
+ ]]></description>
+  <category>gebraut</category>
+  <guid>https://kingoli.net/blog/2026/11/29/red-ale-redemption/</guid>
+  <pubDate>Sun, 29 Nov 2026 22:24:00 GMT</pubDate>
+</item>
 <item>
   <title>Hogwarts Legacy</title>
   <link>https://kingoli.net/blog/2026/10/31/hogwarts-legacy/</link>
@@ -957,112 +1062,6 @@
   <category>gelesen</category>
   <guid>https://kingoli.net/blog/2025/10/19/hexer/</guid>
   <pubDate>Sun, 19 Oct 2025 16:15:00 GMT</pubDate>
-</item>
-<item>
-  <title>Paddington Beer</title>
-  <link>https://kingoli.net/blog/2025/09/21/paddington-beer/</link>
-  <description><![CDATA[ 
-
-
-
-
-<p>In meinem <a href="../../../../2025/08/03/walking-the-hadrians-wall/">England-Urlaub im Juli</a> habe ich natürlich auch das eine oder andere lokale Bier probiert. Am besten hat mir dabei das <a href="https://beerstore.wylambrewery.co.uk/products/Hickey-The-Rake-Limonata-Pale-ABV-4-2-p180785446">Wylam “Hickey The Rake”</a> geschmeckt, welches im schönen Biergarten <a href="https://www.instagram.com/bytheriverbrewco/">SUMMER ON THE SOUTHSIDE</a> in Newcastle aus dem Zapfhahn floss. Die Brauer beschreiben es als <em>Ultra Pale Ale</em>, bei Untappd wird es unter <em>XPA (Extra Pale Ale)</em> geführt - am Ende ist es ein leichtes, süffiges und sehr hopfiges Bier.</p>
-<p>Zeit also, mal wieder ein Pale Ale selber zu brauen - die letzten vier Jahre habe ich mich vor allem IPAs und Sour Bieren gewidmet. Da das <em>Extra</em> in <em>XPA</em> von jeder Brauerei etwas anders interpretiert wird, habe ich ebenfalls meinen eigenen Zugang gesucht: Ausgehend vom Namensgag sollte es geschmacklich in Richtung Orangenmarmelade gehen (nicht zu viel natürlich; wer außer den Engländern mag schon Orangenmarmelade?). Der englische Hopfen <em>First Gold</em> verspricht genau dieses Zitrusaroma, während die British-Ale-Hefe “Whitebread” die Hopfennote betonen soll (was nicht viele englische Hefen tun).</p>
-<p>Da ich meine Biere gerne hazy und weich mag, habe ich ein XPA-Rezept mit Haferflocken abgewandelt und bin damit fast bei meiner klassischen NEIPA-Schüttung herausgekommen - nur eben mit etwas weniger Malz, um irgendwo bei 5% Alkohol zu landen.</p>
-<section id="maische" class="level3">
-<h3 class="anchored" data-anchor-id="maische">Maische</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Malz</th>
-<th>Menge</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>Pale Ale Malz</td>
-<td>1.444g</td>
-</tr>
-<tr class="even">
-<td>Weizenmalz hell</td>
-<td>300g</td>
-</tr>
-<tr class="odd">
-<td>Cara Pils</td>
-<td>75g</td>
-</tr>
-<tr class="even">
-<td>Haferflocken</td>
-<td>75g</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="maischverlauf" class="level3">
-<h3 class="anchored" data-anchor-id="maischverlauf">Maischverlauf</h3>
-<ul>
-<li>Einmaischen bei 71°C, 5 Minuten Rast.</li>
-<li>bei 68°C 60 Minuten Rast</li>
-<li>Abmaischen bei 78°C</li>
-</ul>
-</section>
-<section id="kochen" class="level3">
-<h3 class="anchored" data-anchor-id="kochen">Kochen</h3>
-<table class="caption-top table">
-<thead>
-<tr class="header">
-<th>Zutat</th>
-<th>Menge</th>
-<th>Kochzeit</th>
-</tr>
-</thead>
-<tbody>
-<tr class="odd">
-<td>First Gold</td>
-<td>5g</td>
-<td>60min</td>
-</tr>
-<tr class="even">
-<td>First Gold</td>
-<td>5g</td>
-<td>10min</td>
-</tr>
-<tr class="odd">
-<td>First Gold</td>
-<td>50g</td>
-<td>Whirlpool</td>
-</tr>
-<tr class="even">
-<td>First Gold</td>
-<td>40g</td>
-<td>1 Tag Stopfen</td>
-</tr>
-</tbody>
-</table>
-</section>
-<section id="gärung" class="level3">
-<h3 class="anchored" data-anchor-id="gärung">Gärung</h3>
-<ul>
-<li>GOZDAWA Original British Ale Yeast 04 ‘Whitebread’ (OBAY04)</li>
-</ul>
-</section>
-<section id="das-ergebnis" class="level3">
-<h3 class="anchored" data-anchor-id="das-ergebnis">Das Ergebnis</h3>
-<div class="quarto-figure quarto-figure-center">
-<figure class="figure">
-<p><img src="https://kingoli.net/blog/2025/09/21/paddington-beer/gärverlauf.PNG" class="img-fluid figure-img"></p>
-<figcaption>Gärverlauf Paddington Beer</figcaption>
-</figure>
-</div>
-<p>Die Gärung lief erstaunlich zügig an und kam nach fünf Tagen zur Ruhe, so dass ich mit dem Hopfenstopfen startete. Allerdings wurde dadurch die Gärung wieder aktiviert und es brauchte fünf weitere Tage, bis ich abfüllen konnte - viel zu lange für den Stopfhopfen. Entsprechend deutlich sind die grasigen Noten im Bier vorhanden, die das Gesamtbild etwas stören. Der <em>First Gold</em> Hopfen hat aber wie versprochen abgeliefert und die gewünschten Orangennoten entwickelt.</p>
-
-
-</section>
-
- ]]></description>
-  <category>gebraut</category>
-  <guid>https://kingoli.net/blog/2025/09/21/paddington-beer/</guid>
-  <pubDate>Sun, 21 Sep 2025 22:24:00 GMT</pubDate>
 </item>
 </channel>
 </rss>
